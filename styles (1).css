@@ -1,0 +1,32 @@
+/* Body: light blue background, Arial font for all text */
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+/* Center-align h1 */
+h1 {
+    text-align: center;
+}
+
+/* Paragraphs: dark green text, 18px font size */
+p {
+    color: darkgreen;
+    font-size: 18px;
+}
+
+/* Images: max 300px wide, centered as a block, navy border */
+img {
+    max-width: 300px;
+    display: block;
+    margin: auto;
+    border: 3px solid navy;
+}
+
+/* Unordered lists: light gray background, padding, fixed width, centered */
+ul {
+    background-color: #f0f0f0;
+    padding: 20px 40px;
+    width: 200px;
+    margin: auto;
+}
